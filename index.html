@@ -94,12 +94,14 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
 .hero-slide.active .img{animation:kb 7s var(--ease) forwards}
 @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12)}}
 .hero-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(28,37,38,.9) 0%,rgba(28,37,38,.66) 42%,rgba(28,37,38,.28) 100%)}
-.hero-inner{position:relative;z-index:2;padding:120px 0 80px;max-width:680px}
-.hero h1{color:#fff;font-size:clamp(2.2rem,5.4vw,3.7rem);font-weight:800;margin-bottom:20px}
+.hero-inner{position:relative;z-index:2;padding:128px 0 92px;max-width:780px;margin:0 auto;text-align:center}
+.hero-logo{display:inline-block;background:#fff;border-radius:18px;padding:20px 28px;box-shadow:0 22px 54px -20px rgba(0,0,0,.6);margin-bottom:30px}
+.hero-logo img{width:clamp(230px,33vw,370px);height:auto}
+.hero h1{color:#fff;font-size:clamp(2.05rem,5vw,3.45rem);font-weight:800;margin-bottom:18px}
 .hero h1 .accent{color:#a8c47e}
-.hero p{color:rgba(255,255,255,.9);font-size:1.13rem;max-width:540px;margin-bottom:30px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-.hero-strip{position:relative;z-index:2;display:flex;gap:26px;flex-wrap:wrap;margin-top:38px}
+.hero p{color:rgba(255,255,255,.9);font-size:1.13rem;max-width:560px;margin:0 auto 30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.hero-strip{position:relative;z-index:2;display:flex;gap:26px;flex-wrap:wrap;margin-top:38px;justify-content:center}
 .hero-strip span{display:inline-flex;align-items:center;gap:9px;color:#fff;font-size:.92rem;font-weight:500}
 .hero-strip svg{width:18px;height:18px;color:#a8c47e;flex:0 0 auto}
 .hero-dots{position:absolute;bottom:28px;left:0;right:0;z-index:3;display:flex;gap:10px;justify-content:center}
@@ -120,7 +122,7 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
 .accred-slot{width:148px;height:62px;border:1.5px dashed #c7cdc3;border-radius:10px;display:grid;place-items:center;background:#fff;color:#9aa39a;font-size:.72rem;font-style:italic;text-align:center;padding:6px}
 
 /* ============ SERVICES ============ */
-.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .svc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
 .svc-card::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--forest);transition:width .35s var(--ease)}
 .svc-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d4dacd}
@@ -242,10 +244,10 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
 /* ============ FINAL CTA ============ */
 .cta{position:relative;overflow:hidden}
 .cta .cta-bg{position:absolute;inset:0;background-size:cover;background-position:center}
-.cta::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(36,47,49,.93),rgba(58,81,38,.82))}
-.cta-inner{position:relative;z-index:2;text-align:center;padding:92px 0}
-.cta-inner h2{color:#fff;font-size:clamp(1.9rem,4.5vw,2.9rem);margin-bottom:14px}
-.cta-inner p{color:rgba(255,255,255,.86);max-width:520px;margin:0 auto 28px;font-size:1.08rem}
+.cta::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(36,47,49,.56),rgba(58,81,38,.4))}
+.cta-inner{position:relative;z-index:2;text-align:center;padding:96px 0}
+.cta-inner h2{color:#fff;font-size:clamp(1.9rem,4.5vw,2.9rem);margin-bottom:14px;text-shadow:0 2px 20px rgba(0,0,0,.5)}
+.cta-inner p{color:#fff;max-width:520px;margin:0 auto 28px;font-size:1.08rem;text-shadow:0 1px 12px rgba(0,0,0,.45)}
 .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 
 /* ============ FOOTER ============ */
@@ -274,8 +276,24 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 
+/* ============ ACCREDITATION SEALS ============ */
+.seal{width:120px;display:flex;flex-direction:column;align-items:center;gap:11px;text-align:center}
+.seal .ring{position:relative;width:88px;height:88px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid var(--forest);color:var(--forest);box-shadow:var(--shadow-sm)}
+.seal .ring::after{content:"";position:absolute;inset:6px;border-radius:50%;border:1.5px dashed rgba(71,98,47,.38)}
+.seal .ring svg{width:36px;height:36px}
+.seal .cap{font-family:var(--head);font-weight:700;font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ink);line-height:1.25}
+.foot-seal{position:relative;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.05);border:1.5px solid rgba(168,196,126,.45);color:#a8c47e}
+.foot-seal svg{width:26px;height:26px}
+
+/* ============ BEFORE/AFTER DUO ============ */
+.ba-duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:34px}
+.ba-duo .ba-slider{aspect-ratio:4/3}
+.ba-slider.drag{cursor:ew-resize}
+.ba-sub{text-align:center;font-family:var(--head);font-weight:700;font-size:.92rem;color:var(--ink);margin:14px 0 2px}
+
 /* ============ RESPONSIVE ============ */
 @media(max-width:960px){
+  .ba-duo{grid-template-columns:1fr;gap:16px}
   .why-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:34px}
   .trust-grid{grid-template-columns:repeat(2,1fr);gap:28px 20px}
   .svc-grid{grid-template-columns:repeat(2,1fr)}
@@ -293,10 +311,19 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
 }
 @media(max-width:560px){
   .form-row{grid-template-columns:1fr}
-  .gal-grid{grid-template-columns:1fr;grid-auto-rows:220px}
+  .gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;gap:12px}
   .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
   .hero-strip{gap:14px 22px}
   .call-pill{padding:10px 13px}
+  .hero-logo{padding:15px 19px}
+  .svc-grid{gap:12px}
+  .svc-card{padding:18px 14px}
+  .svc-card::before{height:2px}
+  .svc-ic{width:42px;height:42px;margin-bottom:11px;border-radius:10px}
+  .svc-ic svg{width:21px;height:21px}
+  .svc-card h3{font-size:1rem;margin-bottom:5px}
+  .svc-card p{font-size:.82rem;line-height:1.45}
+  .seal{width:45%}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -347,6 +374,7 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
     <div class="hero-slide"><div class="img" data-bg="hero2"></div></div>
   </div>
   <div class="wrap hero-inner">
+    <div class="hero-logo"><img data-img="logo" alt="Derbyshire Landscaping"></div>
     <h1>Beautiful, built-to-last gardens across <span class="accent">Derbyshire</span></h1>
     <p>Patios, driveways, fencing and full garden transformations — designed and built by a local, family-run team that treats your garden like our own.</p>
     <div class="hero-actions">
@@ -388,12 +416,12 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
     </div>
 
     <div class="accred reveal">
-      <div class="lbl">Accreditations &amp; Approved Installer</div>
+      <div class="lbl">Our Promise To You</div>
       <div class="accred-row">
-        <div class="accred-slot">Accreditation logo</div>
-        <div class="accred-slot">Accreditation logo</div>
-        <div class="accred-slot">Accreditation logo</div>
-        <div class="accred-slot">Accreditation logo</div>
+        <div class="seal"><div class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="cap">Fully<br>Insured</div></div>
+        <div class="seal"><div class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></div><div class="cap">Free<br>Quotes</div></div>
+        <div class="seal"><div class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M9 13.8 7 22l5-3 5 3-2-8.2"/></svg></div><div class="cap">Quality<br>Guaranteed</div></div>
+        <div class="seal"><div class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="cap">Local &amp;<br>Family-Run</div></div>
       </div>
     </div>
   </div>
@@ -425,20 +453,12 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
         <h3>Fencing &amp; Gates</h3><p>Closeboard, panel and feather-edge fencing built solid.</p>
       </div>
       <div class="svc-card">
-        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v3H3zM3 15h18v3H3z"/><path d="M7 9V6h4v3M13 12v3h4v-3"/></svg></div>
-        <h3>Brickwork &amp; Walling</h3><p>Garden walls, retaining walls and feature brickwork.</p>
-      </div>
-      <div class="svc-card">
-        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M3 18l3-4h12l3 4M6 14l2-4h8l2 4M8 10l1.5-3h5L16 10"/></svg></div>
-        <h3>Sleeper Beds &amp; Steps</h3><p>Oak sleeper raised beds, steps and split-level builds.</p>
-      </div>
-      <div class="svc-card">
         <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c0-6 0-9 0-9M12 13c-4 0-7-3-7-7 4 0 7 3 7 7zM12 13c4 0 7-3 7-6-4 0-7 2-7 6z"/></svg></div>
         <h3>Turfing &amp; Lawns</h3><p>Fresh turf and artificial lawns for a year-round finish.</p>
       </div>
       <div class="svc-card">
-        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4M20 21V4M4 7h16M4 11h16M4 15h16M8 4v17M12 4v17M16 4v17"/></svg></div>
-        <h3>Planting &amp; Pergolas</h3><p>Borders, planting schemes and timber pergolas.</p>
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v3H3zM3 15h18v3H3z"/><path d="M7 9V6h4v3M13 12v3h4v-3"/></svg></div>
+        <h3>Brickwork &amp; Walling</h3><p>Garden walls, retaining walls and feature brickwork.</p>
       </div>
     </div>
   </div>
@@ -450,7 +470,27 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
     <div class="center reveal" style="margin-bottom:40px">
       <span class="eyebrow eyebrow--c">See The Difference</span>
       <h2 class="h-sec">Before &amp; After</h2>
-      <p class="lede">Watch one of our recent gardens transformed from start to finish.</p>
+      <p class="lede">Drag the sliders to reveal each transformation — then watch one come to life on video.</p>
+    </div>
+    <div class="ba-duo reveal">
+      <div>
+        <figure class="ba-slider" aria-label="Before and after — rear lawn transformation">
+          <div class="ba-img ba-after" style="background-image:url('a1.jpg')"></div>
+          <div class="ba-img ba-before" style="background-image:url('b1.jpg')"></div>
+          <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
+          <div class="ba-handle"><div class="bar"></div><div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></svg></div></div>
+        </figure>
+        <div class="ba-sub">New lawn &amp; patio — Derby</div>
+      </div>
+      <div>
+        <figure class="ba-slider" aria-label="Before and after — full garden makeover">
+          <div class="ba-img ba-after" style="background-image:url('a2.jpg')"></div>
+          <div class="ba-img ba-before" style="background-image:url('b2.jpg')"></div>
+          <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
+          <div class="ba-handle"><div class="bar"></div><div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></svg></div></div>
+        </figure>
+        <div class="ba-sub">Full garden makeover — Derbyshire</div>
+      </div>
     </div>
     <div class="ba-wrap reveal">
       <figure class="ba-video-card">
@@ -481,8 +521,8 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
       <div class="gal-item tall" data-full="hero3"><div class="gimg" data-bg="hero3"></div><span class="cap">Porcelain patio &amp; sleeper steps</span></div>
       <div class="gal-item" data-full="hero"><div class="gimg" data-bg="hero"></div><span class="cap">Pergola &amp; sandstone patio</span></div>
       <div class="gal-item" data-full="hero2"><div class="gimg" data-bg="hero2"></div><span class="cap">Split-level sandstone &amp; gravel</span></div>
-      <div class="gal-item gal-ph">Add project photo</div>
-      <div class="gal-item gal-ph">Add project photo</div>
+      <div class="gal-item" data-full-src="a1.jpg"><div class="gimg" style="background-image:url('a1.jpg')"></div><span class="cap">Striped lawn &amp; new patio</span></div>
+      <div class="gal-item" data-full-src="a2.jpg"><div class="gimg" style="background-image:url('a2.jpg')"></div><span class="cap">Fresh turf &amp; fencing</span></div>
     </div>
   </div>
 </section>
@@ -625,7 +665,10 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;font-
         <div class="foot-logo"><span class="l1">DERBYSHIRE</span><span class="l2">LANDSCAPING</span></div>
         <p>Local, family-run landscapers covering Derbyshire. Patios, driveways, fencing, turfing, brickwork and full garden transformations — built to last.</p>
         <div class="foot-accred">
-          <div class="slot">Badge</div><div class="slot">Badge</div><div class="slot">Badge</div>
+          <div class="foot-seal" title="Fully Insured"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div class="foot-seal" title="Quality Guaranteed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M9 13.8 7 22l5-3 5 3-2-8.2"/></svg></div>
+          <div class="foot-seal" title="Free Quotes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></div>
+          <div class="foot-seal" title="Local &amp; Family-Run"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
         </div>
       </div>
       <div>
@@ -720,6 +763,22 @@ mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList
   io.observe(v);
 })();
 
+/* ---- Before/After sliders ---- */
+(function(){
+  document.querySelectorAll('.ba-slider').forEach(el=>{
+    const before=el.querySelector('.ba-before'),handle=el.querySelector('.ba-handle');
+    if(!before||!handle)return;let active=false;
+    const set=cx=>{const r=el.getBoundingClientRect();let p=(cx-r.left)/r.width;p=Math.max(0,Math.min(1,p));before.style.width=(p*100)+'%';handle.style.left=(p*100)+'%';};
+    const xy=e=>e.touches&&e.touches[0]?e.touches[0].clientX:e.clientX;
+    el.addEventListener('mousedown',e=>{active=true;el.classList.add('drag');set(xy(e));});
+    el.addEventListener('touchstart',e=>{active=true;set(xy(e));},{passive:true});
+    addEventListener('mousemove',e=>{if(active)set(xy(e));});
+    el.addEventListener('touchmove',e=>{if(active)set(xy(e));},{passive:true});
+    addEventListener('mouseup',()=>{active=false;el.classList.remove('drag');});
+    addEventListener('touchend',()=>{active=false;});
+  });
+})();
+
 /* ---- Reviews ---- */
 (function(){
   const reviews=[
@@ -754,8 +813,10 @@ mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList
 /* ---- Gallery lightbox ---- */
 (function(){
   const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg');
-  document.querySelectorAll('.gal-item[data-full]').forEach(it=>{
-    it.addEventListener('click',()=>{const k=it.getAttribute('data-full');if(IMAGES[k]){lbImg.src=IMAGES[k];lb.classList.add('open');document.body.style.overflow='hidden';}});
+  document.querySelectorAll('.gal-item').forEach(it=>{
+    const k=it.getAttribute('data-full'),src=it.getAttribute('data-full-src');
+    const full=(k&&IMAGES[k])?IMAGES[k]:src;if(!full)return;
+    it.addEventListener('click',()=>{lbImg.src=full;lb.classList.add('open');document.body.style.overflow='hidden';});
   });
   function close(){lb.classList.remove('open');document.body.style.overflow='';}
   document.getElementById('lbClose').addEventListener('click',close);
